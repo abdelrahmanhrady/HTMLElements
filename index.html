@@ -1,0 +1,2279 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>HTML Elements</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .header {
+        background: linear-gradient(90deg, black, white);
+        padding: 0.5rem;
+        color: white;
+        width: 90vw;
+      }
+      .desc {
+        background: linear-gradient(90deg, white, rgb(190, 190, 190));
+        padding: 0.5rem;
+
+        color: black;
+        width: 90vw;
+        border: 0.05rem black solid;
+        margin-bottom: 0.1em;
+      }
+      .desctxt {
+        font-weight: normal;
+      }
+      .all {
+        color: black;
+        text-decoration: none;
+        overflow: hidden;
+        width: 90vw;
+        position: relative;
+        left: 50%;
+        display: block;
+        transform: rotateY(0deg) translateX(-50%);
+        padding: 0.5rem;
+      }
+
+      .codetitle {
+        padding: 0.5rem;
+        width: 90vw;
+        background: rgb(30, 30, 30);
+        color: white;
+        text-align: center;
+      }
+      .code {
+        color: greenyellow;
+      }
+      .codebg {
+        padding: 0.5rem;
+        background: rgb(62, 62, 62);
+        width: 90vw;
+      }
+      .results {
+        background: rgb(206, 206, 206);
+        width: 90vw;
+        padding: 0.5rem;
+      }
+      .line {
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+        background: white;
+        border-top: 0.1rem black dotted;
+        height: 0.1rem;
+        margin-right: 2rem;
+        margin-left: 2rem;
+      }
+      .links:hover {
+        opacity: 0.9;
+      }
+      .links:active {
+        filter: brightness(70%);
+        opacity: 1;
+      }
+      .links {
+        text-decoration: none;
+        cursor: pointer;
+        transition: filter 0.5s ease, opacity 0.5s ease;
+      }
+    </style>
+  </head>
+  <body>    
+    <!--<!DOCTYPE html>-->
+    <div class="all" style="margin-top: 2rem">
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; !DOCTYPE html &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"
+            >All HTML documents start with the following line</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;!DOCTYPE html&gt;</code>
+      </div>
+      <p class="results">Results: None</p>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <html></html> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/html"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; html &gt; &lt; /html &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">Defines all the code within to be html</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;html&gt; <br /><br />
+          &nbsp;&lt;/html&gt;</code
+        >
+      </div>
+      <p class="results">Results: None</p>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <head></head> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; head &gt; &lt; /head &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"
+            >Used for coding any meta tags or other tags that don't affect the
+            website visuals</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;head&gt; <br /><br />
+          &nbsp;&lt;/head&gt;</code
+        >
+      </div>
+      <p class="results">Results: None</p>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <body></body> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/body"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; body &gt; &lt; /body &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"
+            >Used for coding the visuals of the website</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;body&gt; <br /><br />
+          &nbsp;&lt;/body&gt;</code
+        >
+      </div>
+      <p class="results">Results: None</p>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <title></title> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; title &gt; &lt; /title &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">Shows the name of the website on the tab</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;title&gt; <br />&nbsp;&nbsp;&nbsp;HTML Elements<br />&nbsp;&lt;/title&gt;</code
+        >
+      </div>
+      <p class="results">Results: None</p>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <h></h> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; h1 &gt; &lt; /h1 &gt; - &lt; h6 &gt; &lt; /h6 &gt;
+        </h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Header text, bolder and bigger than normal text</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;h1&gt; h1 &lt;/h1&gt; &lt;h3&gt; h3 &lt;/h3&gt; &lt;h6&gt; h6
+          &lt;/h6&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <h1>h1</h1>
+        <h3>h3</h3>
+        <h6>h6</h6>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <p></p> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; p &gt; &lt; /p &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Paragraph, small text</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;p&gt; example text &lt;/p&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <p>example text</p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <a></a> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; a &gt; &lt; /a &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Hyperlink, small text that works like a link when clicked</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;a href="https://www.w3schools.com/html/"&gt; example text
+          &lt;/a&gt;</code
+        >
+      </div>
+      <div
+        class="results"
+        style="position: relative; left: 50%; transform: translateX(-50%)"
+      >
+        Results: <a href="https://www.w3schools.com/html/">example text</a>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <br/> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; br /&gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Break Line, Acts like <kbd>Enter</kbd> by going to the next
+            line</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;p&gt; example &lt;br/&gt; text &lt;/p&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <p>
+          example <br />
+          text
+        </p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <abbr></abbr> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/abbr"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; abbr &gt; &lt; /abbr &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Abbreviation, When hovered, shows what the abbreviation stands
+            for</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;abbr title="Health Insurance Portability and Accountability
+          Act"&gt; HIPAA &lt;/abbr&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <abbr title="Health Insurance Portability and Accountability Act"
+          >HIPAA</abbr
+        >
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <cite></cite> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/cite"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; cite &gt; &lt; /cite &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Used when citing creative work, italicizes text</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;cite&gt; Star Wars &lt;/cite&gt;</code>
+      </div>
+      <div class="results">Results: <cite>Star Wars</cite></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <blockquote></blockquote> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/blockquote"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; blockquote &gt; &lt; /blockquote &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Blockquote, used for quoting text from a source</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;blockquote cite="https://example.com/"&gt; example text
+          &lt;/blockquote&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <blockquote cite="https://example.com/">example text</blockquote>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <q></q> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/q"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; q &gt; &lt; /q &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Quotation marks</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;q&gt; example text &lt;/q&gt;</code>
+      </div>
+      <div class="results">Results: <q>example text</q></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <kbd></kbd> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; kbd &gt; &lt; /kbd &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Keyboard, used when referencing a Key Press</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;kbd&gt; Space &lt;/kbd&gt;</code>
+      </div>
+      <div class="results">Results: <kbd>Space</kbd></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <code></code> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; code &gt; &lt; /code &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"> Code, used for referencing code</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;code&gt; var example = 0 &lt;/code&gt;</code>
+      </div>
+      <div class="results">Results: <code>var example = 0</code></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <samp></samp> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/samp"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; samp &gt; &lt; /samp &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Sample of computer program, looks like &lt;code&gt;</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;samp&gt; var example = 0 &lt;/samp&gt;</code>
+      </div>
+      <div class="results">Results: <samp>var example = 0</samp></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <b></b> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/b"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; b &gt; &lt; /b &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Makes the text bold</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;b&gt; example text &lt;/b&gt;</code>
+      </div>
+      <div class="results">Results: <b> example text </b></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <strong></strong> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/strong"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; strong &gt; &lt; /strong &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Used to declare importance, makes text bold</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;strong&gt; example text &lt;/strong&gt;</code>
+      </div>
+      <div class="results">Results: <strong> example text</strong></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <small></small> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/small"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; small &gt; &lt; /small &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Used for less important text, makes text smaller</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;small&gt; example text &lt;/small&gt;</code>
+      </div>
+      <div class="results">Results: <small> example text </small></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <span></span> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/span"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; span &gt; &lt; /span &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Allows you to distinguish a single part of the text for CSS styling
+            without jumping to a new line</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;p&gt; example &lt;span&gt; text &lt;/span&gt;&lt;/p&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <p>example <span> text </span></p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <sup></sup> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/sup"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; sup &gt; &lt; /sup &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Supertext</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;p&gt; e &lt;sup&gt; x &lt;/sup&gt;&lt;/p&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <p>e<sup> x </sup></p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <sub></sub> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/sub"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; sub &gt; &lt; /sub &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Subscript</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;p&gt; H &lt;sub&gt; 2 &lt;/sub&gt; O &lt;/p&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <p>H <sub> 2 </sub> O</p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <address></address> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/address"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; address &gt; &lt; /address &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Used for contact information, italicizes text</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;address&gt; Cookie Str &lt;/address&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <address>Cookie Str</address>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <ol></ol> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; ol &gt; &lt; /ol &gt; &amp; &lt; li &gt; &lt; /li &gt;
+        </h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Ordered List & List item</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;ol&gt; &lt;li&gt; Item One &lt;/li&gt; &lt;li&gt; Item Two
+          &lt;/li&gt; &lt;/ol&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <ol style="position: relative; left: 10px">
+          <li>Item One</li>
+          <li>Item Two</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <ul></ul> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; ul &gt; &lt; /ul &gt; &amp; &lt; li &gt; &lt; /li &gt;
+        </h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Unordered List & List item</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;ul&gt; &lt;li&gt; Item One &lt;/li&gt; &lt;li&gt; Item Two
+          &lt;/li&gt; &lt;/ul&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <ul style="position: relative; left: 10px">
+          <li>Item One</li>
+          <li>Item Two</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <dl></dl> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dd"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; dl &gt; &lt; /dl &gt; &amp; &lt; dt &gt; &lt; /dt &gt; &amp; &lt;
+          dd &gt; &lt; /dd &gt;
+        </h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Description List, Description Title & Description Description, A
+            rare format for a list. Works better with CSS
+          </span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;dl&gt; <br />
+          &nbsp; &lt; dt &gt; Coffee &lt;/dt&gt; <br />
+          &nbsp; &lt; dd &gt; Hot Drink &lt;/dd&gt;<br />
+          &nbsp; &lt; dt &gt; Milk &lt;/dt&gt; <br />
+          &nbsp; &lt; dd &gt; Cold Drink &lt;/dd&gt; <br />
+          &lt;/dl&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <dl>
+          <dt>Coffee</dt>
+          <dd>Hot Drink</dd>
+          <dt>Milk</dt>
+          <dd>Cold Drink</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <data></data> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/data"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; data &gt; &lt; /data &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works similiar to a span, but instead of styling, it assigns a
+            machine readable value to the text within</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;ul&gt;<br />
+          &nbsp;&nbsp;&lt;li&gt;&lt;data
+          value="1"&gt;First&lt;/data&gt;&lt;/li&gt;<br />
+          &nbsp;&nbsp;&lt;li&gt;&lt;data
+          value="2"&gt;Second&lt;/data&gt;&lt;/li&gt;<br />
+          &nbsp;&nbsp;&lt;li&gt;&lt;data
+          value="3"&gt;Third&lt;/data&gt;&lt;/li&gt;<br />
+          &lt;/ul&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <ul>
+          <li><data value="1">First</data></li>
+          <li><data value="2">Second</data></li>
+          <li><data value="3">Third</data></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <del></del> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/del"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; del &gt; &lt; /del &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Deleted Text, text has a line running through it</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;del&gt; example text &lt;/del&gt;</code>
+      </div>
+      <div class="results">Results: <del> example text </del></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <ins></ins> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ins"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; ins &gt; &lt; /ins &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"> Inserted text, has a line under it</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;ins&gt; example text &lt;/ins&gt;</code>
+      </div>
+      <div class="results">Results: <ins> example text </ins></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <dfn></dfn> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dfn"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; dfn &gt; &lt; /dfn &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Definition, italicizes the text and uses different font style</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;p&gt; &lt;dfn&gt; Definition &lt;/dfn&gt; is a statement of the
+          exact meaning of a word, especially in a dictionary. &lt;/p&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <p>
+          <dfn> Definition </dfn> is a statement of the exact meaning of a word,
+          especially in a dictionary.
+        </p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <em></em> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/em"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; em &gt; &lt; /em &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"> Emphasized text, italicizes text</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;em&gt; example term &lt;/em&gt;</code>
+      </div>
+      <div class="results">Results: <em> example term </em></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <hr/> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; hr/ &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Horizontal line, very thin though can be adjusted through CSS</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;hr/&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <hr />
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <i></i> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; i &gt; &lt; /i &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> italicized Text</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;i&gt; example text &lt;/i&gt;</code>
+      </div>
+      <div class="results">Results: <i> example text </i></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <mark></mark> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; mark &gt; &lt; /mark &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Highlights text</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;mark&gt; example text &lt;/mark&gt;</code>
+      </div>
+      <div class="results">Results: <mark> example text </mark></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <pre></pre> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/pre"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; pre &gt; &lt; /pre &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Text within is shown exactly as how its written (doesn't auto space,
+            and you can use Enter instead of <code>&lt;br/&gt;</code>)
+          </span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          <pre>
+&lt;pre&gt;
+        example text
+            with spacing
+&lt;/pre&gt;</pre
+          >
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <pre>
+        example text
+            with spacing
+    </pre
+        >
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <bdo></bdo> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/bdo"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; bdo &gt; &lt; /bdo &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Direction of text, in this case its Right to Left</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;bdo dir="rtl"&gt; example text &lt;/bdo&gt;</code
+        >
+      </div>
+      <div class="results">Results: <bdo dir="rtl"> example text </bdo></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <bdi></bdi> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/bdi"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; bdi &gt; &lt; /bdi &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Isolates text that can potentioally invole langauge formats that go
+            from Right to Left like Arabic</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;p&gt;&lt;bdi&gt; العربية &lt;/bdi&gt;: Means
+          Arabic&lt;/p&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <p><bdi> العربية </bdi>: Means Arabic</p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <ruby></ruby> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ruby"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; ruby &gt; &lt; /ruby &gt;, &lt; rt &gt;, &lt; rp &gt;
+        </h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Ruby annotations, allows for text to be written on top of the
+            character for pronounacations like in Japanese. Use
+            <code>&lt;rt&gt;</code> for edclaring the the text that should be on
+            top and <code>&lt;rp&gt;</code> for fallback text in case the
+            browser doesn't support that characters
+          </span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;ruby&gt; 明日 &lt;rp&gt;(
+          &lt;/rp&gt;&lt;rt&gt;あした&lt;/rt&gt;&lt;rp&gt; )&lt;/rp&gt;
+          &lt;/ruby&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <ruby>明日<rp>(</rp><rt>あした</rt><rp>)</rp></ruby>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <s></s> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/s"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; s &gt; &lt; /s &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Inaccurate text (works like <code>&lt; del &gt;</code>), Text has
+            line going through it</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;s&gt; example text &lt;/s&gt;</code>
+      </div>
+      <div class="results">Results: <s> example text </s></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <u></u> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/u"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; u &gt; &lt; /u &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> Underline </span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;u&gt; example text &lt;/u&gt;</code>
+      </div>
+      <div class="results">Results: <u> example text </u></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <var></var> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/var"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; var &gt; &lt; /var &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Represents mathematical variables, italicizes text</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;var&gt; example text &lt;/var&gt;</code>
+      </div>
+      <div class="results">Results: <var> example text </var></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <wbr> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/wbr"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; wbr &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Word Break, used on very long words that can't fit the screen</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;p&gt;example&lt;wbr/&gt;text&lt;/p&gt;<br />
+          &lt;p&gt;exampleeeeeeeeee...e&lt;wbr/&gt;text&lt;/p&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <p>example<wbr />text</p>
+        <p>
+          exampleeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee<wbr />text
+        </p>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <div></div> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; div &gt; &lt; /div &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Divider, most commonly used HTML container</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;div&gt; example text &lt;/div&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <div>example text</div>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <nav></nav> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; nav &gt; &lt; /nav &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works like a <code>&lt;div&gt;</code>, but has a differen't name for
+            organization purposes</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;nav&gt; example text &lt;/nav&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <nav>example text</nav>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <header></header> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; header &gt; &lt; /header &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works like a <code>&lt;div&gt;</code>, but has a differen't name for
+            organization purposes</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;header&gt; example text &lt;/header&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <header>example text</header>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <footer></footer> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; footer &gt; &lt; /footer &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works like a <code>&lt;div&gt;</code>, but has a differen't name for
+            organization purposes</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;footer&gt; example text &lt;/footer&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <footer>example text</footer>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <main></main> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; main &gt; &lt; /main &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works like a <code>&lt;div&gt;</code>, but has a differen't name for
+            organization purposes</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;main&gt; example text &lt;/main&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <main>example text</main>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <section></section> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; section &gt; &lt; /section &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works like a <code>&lt;div&gt;</code>, but has a differen't name for
+            organization purposes</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;section&gt; example text &lt;/section&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <section>example text</section>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <article></article> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; article &gt; &lt; /article &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Works like a <code>&lt;div&gt;</code>, but has a differen't name for
+            organization purposes</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;article&gt; example text &lt;/article&gt;</code>
+      </div>
+      <div class="results">
+        Results:
+        <article>example text</article>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <canvas></canvas> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; canvas &gt; &lt; /canvas &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt"> Used to draw graphics via JavaScript</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;canvas width="200" height="100"&gt; example text
+          &lt;/canvas&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <canvas width="200" height="100"> example text </canvas>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <button></button> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; button &gt; &lt; /button &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Clickable button, used for Javascript with onClick property</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;button&gt; example text &lt;/button&gt;</code>
+      </div>
+      <div class="results">Results: <button>example text</button></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <details></details> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; details &gt; &lt; /details &gt; &amp; &lt; summary &gt; &lt;
+          /summary &gt;
+        </h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Represents text that can be opened and closed.</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;details&gt; &lt;summary&gt; example text &lt;/summary&gt; More
+          details here... &lt;/details&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <details>
+          <summary>example text</summary>
+          More details here...
+        </details>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <meter></meter> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; meter &gt; &lt; /meter &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Shows a bar that can be used for adjusting scalar values (used to
+            indicate battery, volume, or HP bars)</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;meter value="60" min="0" max="100"&gt;&lt;/meter&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results: <meter value="60" min="0" max="100"></meter>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <progress></progress> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; progress &gt; &lt; /progress &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Shows a bar that is used to indicate progression (used as a loading
+            bar)</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results: <progress value="70" max="100"></progress>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <noscript></noscript> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; noscript &gt; &lt; /noscript &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Text shows if the user's browser doesn't support Javascript or has
+            it disabled</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;noscript&gt; example text &lt;/noscript&gt;</code
+        >
+      </div>
+      <div class="results">Results: <noscript> example text </noscript></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <svg></svg> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/svg"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; svg &gt; &lt; /svg &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Container for SVG graphics — used to draw vector shapes, paths,
+            text, and more</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="100" height="50"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;text x="0" y="15"&gt;example text&lt;/text&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="100" height="50" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="15">example text</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <circle></circle> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/circle"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; circle &gt;</h3>
+        <h4 class="desc">
+          Description: <span class="desctxt"> SVG Circle</span>
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="100" height="100"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;circle cx="50" cy="50" r="40" fill="blue" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="40" fill="blue" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <rect></rect> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/rect"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; rect &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Draws a rectangle using x, y, width, height, and optional rounded
+            corners</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="120" height="100"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;rect x="10" y="10" width="100" height="80" rx="10"
+          ry="10" fill="orange" stroke="black" stroke-width="2" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="120" height="100" xmlns="http://www.w3.org/2000/svg">
+          <rect
+            x="10"
+            y="10"
+            width="100"
+            height="80"
+            rx="10"
+            ry="10"
+            fill="orange"
+            stroke="black"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <ellipse></ellipse> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/ellipse"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; ellipse &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Draws an ellipse using center coordinates and radii</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="150" height="100"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;ellipse cx="75" cy="50" rx="60" ry="30" fill="purple"
+          stroke="black" stroke-width="2" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="150" height="100" xmlns="http://www.w3.org/2000/svg">
+          <ellipse
+            cx="75"
+            cy="50"
+            rx="60"
+            ry="30"
+            fill="purple"
+            stroke="black"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <line></line> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/line"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; line &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Draws a straight line between two points using x1, y1, x2, y2</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="200" height="50"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;line x1="10" y1="25" x2="190" y2="25" stroke="red"
+          stroke-width="4" stroke-linecap="round" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="200" height="50" xmlns="http://www.w3.org/2000/svg">
+          <line
+            x1="10"
+            y1="25"
+            x2="190"
+            y2="25"
+            stroke="red"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <polygon></polygon> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/polygon"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; polygon &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Draws a closed shape connecting multiple points</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="150" height="150"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;polygon points="75,0 150,150 0,150" fill="gold"
+          stroke="black" stroke-width="2" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+          <polygon
+            points="75,0 150,150 0,150"
+            fill="gold"
+            stroke="black"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <polyline></polyline> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/polyline"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; polyline &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Draws connected straight lines between multiple points (open
+            shape)</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="150" height="150"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;polyline points="10,140 50,10 90,100 130,30"
+          stroke="blue" stroke-width="3" fill="none" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+          <polyline
+            points="10,140 50,10 90,100 130,30"
+            stroke="blue"
+            stroke-width="3"
+            fill="none"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <text></text> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/text"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; text &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Adds text to the SVG canvas at a specific coordinate</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="200" height="50"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;text x="10" y="35" font-family="Arial" font-size="24"
+          fill="black"&gt;example text&lt;/text&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="200" height="50" xmlns="http://www.w3.org/2000/svg">
+          <text x="10" y="35" font-family="Arial" font-size="24" fill="black">
+            example text
+          </text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <path></path> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/path"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; path &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Draws complex shapes using a series of commands in the "d"
+            attribute</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="200" height="100"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;path d="M10 80 C 40 10, 65 10, 95 80 S 150 150, 180
+          80" stroke="teal" stroke-width="3" fill="none" /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="200" height="100" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M10 80 C 40 10, 65 10, 95 80 S 150 150, 180 80"
+            stroke="teal"
+            stroke-width="3"
+            fill="none"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <g></g> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/g"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; g &gt; &lt; /g &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Groups multiple SVG elements together so you can apply shared styles
+            or transformations</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="150" height="100"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;g fill="skyblue" stroke="black"
+          stroke-width="2"&gt;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&lt;circle cx="30" cy="50" r="20" /&gt;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&lt;rect x="70" y="30" width="50" height="40"
+          /&gt;<br />
+          &nbsp;&nbsp;&lt;/g&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="150" height="100" xmlns="http://www.w3.org/2000/svg">
+          <g fill="skyblue" stroke="black" stroke-width="2">
+            <circle cx="30" cy="50" r="20" />
+            <rect x="70" y="30" width="50" height="40" />
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <defs></defs> & <use></use> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/SVG/Element/defs"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">
+          &lt; defs &gt; &lt; /defs &gt; &amp; &lt; use &gt;
+        </h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            <code>&lt;defs&gt;</code> defines reusable SVG content.
+            <code>&lt;use&gt;</code> inserts copies of defined elements</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;svg width="200" height="100"
+          xmlns="http://www.w3.org/2000/svg"&gt;<br />
+          &nbsp;&nbsp;&lt;defs&gt;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&lt;circle id="myCircle" cx="0" cy="0" r="20"
+          fill="orange" /&gt;<br />
+          &nbsp;&nbsp;&lt;/defs&gt;<br />
+          &nbsp;&nbsp;&lt;use href="#myCircle" x="30" y="50" /&gt;<br />
+          &nbsp;&nbsp;&lt;use href="#myCircle" x="90" y="50" fill="green"
+          /&gt;<br />
+          &lt;/svg&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <svg width="200" height="100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <circle id="myCircle" cx="0" cy="0" r="20" fill="orange" />
+          </defs>
+          <use href="#myCircle" x="30" y="50" />
+          <use href="#myCircle" x="90" y="50" fill="green" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <template></template> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; template &gt; &lt; /template &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            The text inside isn't shown automatically and can be rendered using
+            Javascript</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code"
+          >&lt;template&gt; example text &lt;/template&gt;</code
+        >
+      </div>
+      <div class="results">
+        Results:
+        <template> example text </template>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <time></time> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; time &gt; &lt; /time &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Represents a specific time or date, optionally with a machine
+            readable datetime attribute</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;time datetime="2025-06-29T14:00"&gt;June 29, 2025 at 2
+          PM&lt;/time&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results: <time datetime="2025-06-29T14:00">June 29, 2025 at 2 PM</time>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <dialog></dialog> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; dialog &gt; &lt; /dialog &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Represents a modal or non-modal dialog box that can be opened and
+            closed with JavaScript, (in this example I manually set its position
+            property to relative to align it. However on default it's set to
+            absolute.</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;dialog open style="position:relative;"&gt;example
+          text&lt;/dialog&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <dialog open style="position: relative">example text</dialog>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <input></input> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; input &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Allows the user to write text that is then used in JavaScript</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;input type="text" name="username" placeholder="example text"
+          required /&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <input
+          type="text"
+          name="username"
+          placeholder="example text"
+          required
+        />
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <label></label> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; label &gt; &lt; /label &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Defines a label for an input element. Clicking the label focuses or
+            activates the input</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;label for="name"&gt;example text&lt;/label&gt;<br />
+          &lt;input type="text" id="name" name="name" /&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <label for="name">example text</label>
+        <input type="text" id="name" name="name" />
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <form></form> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; form &gt; &lt; /form &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Container for user input fields. Can be submitted to a server using
+            HTTP methods</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">
+          &lt;form action="/submit" method="post"&gt;<br />
+          &nbsp;&nbsp;&lt;input type="text" name="username" placeholder="example
+          text" /&gt;<br />
+          &nbsp;&nbsp;&lt;button type="submit"&gt;Submit&lt;/button&gt;<br />
+          &lt;/form&gt;
+        </code>
+      </div>
+      <div class="results">
+        Results:
+        <form action="/submit" method="post">
+          <input type="text" name="username" placeholder="example text" />
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- <small></small> -->
+    <div class="all" >
+      <a
+        href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code"
+        target="_blank"
+        class="links"
+      >
+        <h3 class="header">&lt; small &gt; &lt; /small &gt;</h3>
+        <h4 class="desc">
+          Description:
+          <span class="desctxt">
+            Used for less important text, makes text smaller</span
+          >
+        </h4>
+      </a>
+      <h4 class="codetitle">Code</h4>
+      <div class="codebg">
+        <code class="code">&lt;small&gt; example text &lt;/small&gt;</code>
+      </div>
+      <div class="results">Results: <small> example text </small></div>
+    </div>
+
+  </body>
+</html>
